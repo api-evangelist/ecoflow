@@ -107,7 +107,24 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ecoflow Agentic Access](https://apis.io/agentic-access/ecoflow/ecoflow-agentic-access/)
+- [EcoFlow Agentic Access](https://apis.io/agentic-access/ecoflow/ecoflow-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CertificationResponse](https://apis.io/schemas/ecoflow/ecoflow-certification-response/)
+- [CommandResponse](https://apis.io/schemas/ecoflow/ecoflow-command-response/)
+- [DeviceListResponse](https://apis.io/schemas/ecoflow/ecoflow-device-list-response/)
+- [GetQuotaRequest](https://apis.io/schemas/ecoflow/ecoflow-get-quota-request/)
+- [QuotaResponse](https://apis.io/schemas/ecoflow/ecoflow-quota-response/)
+- [SetQuotaRequest](https://apis.io/schemas/ecoflow/ecoflow-set-quota-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Ecoflow Context](https://apis.io/jsonld/ecoflow/ecoflow-context/)
 
 #### Collections (3)
 
@@ -117,18 +134,26 @@ Postman and Open Collection request collections.
 - [EcoFlow IoT Open Platform Devices MQTT API](https://apis.io/collections/ecoflow/open-ecoflow-mqtt-api/)
 - [EcoFlow IoT Open Platform Devices Quota API](https://apis.io/collections/ecoflow/open-ecoflow-quota-api/)
 
-#### Overlays (1)
+#### Overlays (3)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Ecoflow Iot Overlay](https://apis.io/overlays/ecoflow/ecoflow-iot-overlay/)
+- [EcoFlow Devices Api Certification Overlay](https://apis.io/overlays/ecoflow/ecoflow-devices-api-certification-overlay/)
+- [EcoFlow Iot Overlay](https://apis.io/overlays/ecoflow/ecoflow-iot-overlay/)
+- [EcoFlow Mqtt Api Certification Overlay](https://apis.io/overlays/ecoflow/ecoflow-mqtt-api-certification-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [EcoFlow API Rules](https://apis.io/rules/ecoflow/ecoflow-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ecoflow Authentication](https://apis.io/security/ecoflow/ecoflow-authentication/)
-- [Ecoflow Domain Security](https://apis.io/security/ecoflow/ecoflow-domain-security/)
+- [EcoFlow Authentication](https://apis.io/security/ecoflow/ecoflow-authentication/)
+- [EcoFlow Domain Security](https://apis.io/security/ecoflow/ecoflow-domain-security/)
 
 ## Where to find this API
 
@@ -139,21 +164,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://developer.ecoflow.com)
 - [Support](https://developer.ecoflow.com)
 - [Blog](https://www.ecoflow.com/us/blog)
+- [Terms of service](https://us.ecoflow.com:443/pages/terms-of-use)
+- [Privacy policy](https://us.ecoflow.com:443/pages/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 25.6** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 26.5** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 60.3 |
-| Contract governance | 4.5 |
+| Contract quality | 60.6 |
+| Contract governance | 18.2 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 16.1 |
 | Access clarity | 0.0 |
 
-**Agent readiness 25.0** — agent-aware
+**Agent readiness 46.4** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -161,23 +188,30 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | — |
-| Error Semantics | derived (partial credit) |
+| Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | — |
-| Event Surface Described | derived (partial credit) |
+| Event Surface Described | verified |
 | Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 13.9** — Energy & Utilities
+**Regulatory alignment 9.0** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ecoflow/](https://apis.io/providers/ecoflow/).
 
